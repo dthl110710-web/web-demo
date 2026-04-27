@@ -1,0 +1,168 @@
+:root {
+  --pink: #ffd1e8;
+  --pink-deep: #ff95c8;
+  --yellow: #fff1a6;
+  --cream: #fff9ef;
+  --text: #5a4563;
+  --shadow: 0 10px 20px rgba(255, 149, 200, 0.2);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Nunito", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text);
+  background: linear-gradient(160deg, #ffe8f4, #fff7cc);
+  min-height: 100vh;
+}
+
+.app-header,
+.app-footer {
+  text-align: center;
+  padding: 1.25rem;
+}
+
+.app-header h1 {
+  margin-bottom: 0.4rem;
+}
+
+.app-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+  padding: 0 1rem 1.5rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card {
+  background: var(--cream);
+  border-radius: 1.25rem;
+  padding: 1rem;
+  box-shadow: var(--shadow);
+  border: 2px solid rgba(255, 149, 200, 0.25);
+}
+
+h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  display: grid;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+  border-radius: 0.75rem;
+  border: 1px solid #f2b1cf;
+  padding: 0.55rem 0.7rem;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--pink-deep);
+  box-shadow: 0 0 0 3px rgba(255, 149, 200, 0.18);
+}
+
+button {
+  cursor: pointer;
+  background: var(--pink);
+  font-weight: 700;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  background: #ffc2df;
+}
+
+.bubble {
+  margin-top: 0.8rem;
+  padding: 0.8rem;
+  border-radius: 1rem;
+  background: var(--yellow);
+  min-height: 3rem;
+  line-height: 1.45;
+}
+
+.planner-grid {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.planner-day {
+  background: #fff;
+  border: 1px solid #ffd8a3;
+  border-radius: 0.8rem;
+  padding: 0.65rem;
+}
+
+.day-row {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.form-inline {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.7rem;
+}
+
+#calendar-summary {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.event-chip {
+  background: #fff;
+  border-left: 4px solid var(--pink-deep);
+  padding: 0.45rem 0.6rem;
+  border-radius: 0.6rem;
+}
+
+.library-list {
+  margin-top: 0.8rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.library-item {
+  background: #fff;
+  border: 1px solid #ffd8ea;
+  border-radius: 0.9rem;
+  padding: 0.65rem;
+}
+
+.library-item h3 {
+  margin: 0 0 0.2rem;
+  font-size: 1rem;
+}
+
+.library-item p {
+  margin: 0.2rem 0;
+}
+
+@media (max-width: 520px) {
+  .day-row {
+    grid-template-columns: 1fr;
+  }
+}

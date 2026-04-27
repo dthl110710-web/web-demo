@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Study Bloom - Personal Productivity App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <h1>🌸 Study Bloom</h1>
+      <p>Your cute and beginner-friendly productivity buddy</p>
+    </header>
+
+    <main class="app-grid">
+      <section class="card" id="new-day-card">
+        <h2>☀️ New Day</h2>
+        <form id="new-day-form" class="form-grid">
+          <label>
+            Wake-up time
+            <input type="time" id="wakeTime" required />
+          </label>
+
+          <label>
+            Study mood
+            <select id="mood" required>
+              <option value="">Choose mood</option>
+              <option>Happy</option>
+              <option>Tired</option>
+              <option>Motivated</option>
+              <option>Calm</option>
+              <option>Stressed</option>
+            </select>
+          </label>
+
+          <label>
+            Subject
+            <select id="subject" required></select>
+          </label>
+
+          <label>
+            Study duration (hours)
+            <input type="number" id="duration" min="0.5" max="8" step="0.5" required />
+          </label>
+
+          <button type="submit">Suggest study method</button>
+        </form>
+
+        <div id="study-suggestion" class="bubble" aria-live="polite"></div>
+      </section>
+
+      <section class="card">
+        <h2>📅 Weekly Planner</h2>
+        <div id="weekly-planner" class="planner-grid"></div>
+      </section>
+
+      <section class="card">
+        <h2>🗓️ Monthly Calendar</h2>
+        <form id="event-form" class="form-inline">
+          <input type="date" id="eventDate" required />
+          <input type="text" id="eventTitle" placeholder="Important event" required />
+          <button type="submit">Add event</button>
+        </form>
+        <div id="calendar-summary"></div>
+      </section>
+
+      <section class="card">
+        <h2>📚 Study Library</h2>
+        <form id="library-form" class="form-grid">
+          <label>
+            Subject
+            <input type="text" id="librarySubject" placeholder="e.g. Toán" required />
+          </label>
+          <label>
+            Book / Resource
+            <input type="text" id="libraryBook" placeholder="e.g. SGK Toán 11" required />
+          </label>
+          <label>
+            Notes / Comments
+            <textarea id="libraryNote" rows="3" placeholder="Write your study notes..."></textarea>
+          </label>
+          <button type="submit">Save to library</button>
+        </form>
+        <div id="library-list" class="library-list"></div>
+      </section>
+    </main>
+
+    <footer class="app-footer">Made with 💛 + 🌸 for focused study days</footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
